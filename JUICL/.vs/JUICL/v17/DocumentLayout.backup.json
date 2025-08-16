@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|d:\\!platform\\autofw\\autotestplan\\juicl\\juicl\\oodcal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\oodcal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\juicl\\uicl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\uicl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|d:\\!platform\\autofw\\autotestplan\\juicl\\juicl\\staticfunc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\staticfunc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|d:\\!platform\\autofw\\autotestplan\\juicl\\juicl\\vtc5d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\vtc5d.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|JUICL||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\juicl\\wprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\wprojects.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\juicl\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|solutionrelative:juicl\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBCF3B0-A335-4B19-8CF6-690F37B0FF52}|JUICL\\JUICL.csproj|d:\\!platform\\autofw\\autotestplan\\juicl\\juicl\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OODCal.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\OODCal.cs",
+              "RelativeDocumentMoniker": "JUICL\\OODCal.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\OODCal.cs",
+              "RelativeToolTip": "JUICL\\OODCal.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T03:28:22.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StaticFunc.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\StaticFunc.cs",
+              "RelativeDocumentMoniker": "JUICL\\StaticFunc.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\StaticFunc.cs",
+              "RelativeToolTip": "JUICL\\StaticFunc.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T03:09:40.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VTC5D.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\VTC5D.cs",
+              "RelativeDocumentMoniker": "JUICL\\VTC5D.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\VTC5D.cs",
+              "RelativeToolTip": "JUICL\\VTC5D.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:38:14.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WProjects.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\WProjects.cs",
+              "RelativeDocumentMoniker": "JUICL\\WProjects.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\WProjects.cs",
+              "RelativeToolTip": "JUICL\\WProjects.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:37:47.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UICL.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\UICL.cs",
+              "RelativeDocumentMoniker": "JUICL\\UICL.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\UICL.cs",
+              "RelativeToolTip": "JUICL\\UICL.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T02:35:36.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "JUICL\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "JUICL\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T06:51:04.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JUICL",
+              "DocumentMoniker": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\JUICL.csproj",
+              "RelativeDocumentMoniker": "JUICL\\JUICL.csproj",
+              "ToolTip": "D:\\!Platform\\AutoFW\\AutoTestPlan\\JUICL\\JUICL\\JUICL.csproj",
+              "RelativeToolTip": "JUICL\\JUICL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-02-17T09:51:57.344Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
